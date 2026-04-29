@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akon — Официальный Фан-сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo"> AKON<span>WORLD</span></div>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">Об артисте</a></li>
+                    <li><a href="#albums" class="nav__link">Альбомы</a></li>
+                    <li><a href="#tracks" class="nav__link">Треки</a></li>
+                    <li><a href="#contact" class="nav__link">Связь</a></li>
+                </ul>
+            </nav>
+            <a href="https://www.youtube.com/channel/UC6IBMCQ6-d7p41KHxOsq4RA" target="_blank" class="btn btn--small">Смотреть все клипы</a>
+            <button class="burger" id="burger">
+                <span></span>
+            </button>
+        </div>
+        <link rel="stylesheet" href="skin.css">
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Голос целого поколения</h1>
+                    <p class="hero__desc">Эйкон — легенда R&B и хип-хопа, чьи треки покорили мировые чарты. Узнайте больше о творчестве артиста.</p>
+                    <a href="#tracks" class="btn">Слушать сейчас</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">Достижения</h2>
+                <div class="grid-3">
+                    <div class="card-feature">
+                        <h3>35 млн</h3>
+                        <p>Проданных альбомов по всему миру</p>
+                    </div>
+                    <div class="card-feature">
+                        <img src="240_F_1823660314_wDP4abAzxNSKAhwwTcy7UhjeRS9g3Q9O.jpg" alt="Товар" class="card-image">
+                        <h3>5 номинаций</h3>
+                        <p>На престижную премию Грэмми</p>
+                    </div>
+                    <div class="card-feature">
+                        <h3>Top 1</h3>
+                        <p>Первый артист, занявший два первых места в Billboard Hot 100 одновременно</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="albums" id="albums">
+            <div class="container">
+                <h2 class="section-title">Дискография</h2>
+                <div class="grid-3">
+                    <article class="card">
+                        <div class="card__img">Trouble</div>
+                        <div class="card__body">
+                            <h3>Trouble</h3>
+                            <p>2004 год.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__img">Konvicted</div>
+                        <div class="card__body">
+                            <h3>Konvicted</h3>
+                            <p>2006 год.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card__img">Freedom</div>
+                        <div class="card__body">
+                            <h3>Freedom</h3>
+                            <p>2008 год.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tracks" id="tracks">
+            <div class="container">
+                <h2 class="section-title">Лучшие хиты на YouTube</h2>
+                <div class="tracks-list">
+                    <div class="track-item">
+                        <span class="track-name">Lonely</span>
+                        <a href="https://www.youtube.com/watch?v=6EEW-9NDM5k&list=RD6EEW-9NDM5k&start_radio=1&pp=ygUEYWtvbqAHAQ%3D%3D" target="_blank" class="track-link">Смотреть клип →</a>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Smack That (ft. Eminem)</span>
+                        <a href="https://www.youtube.com/watch?v=bKDdT_nyP54" target="_blank" class="track-link">Смотреть клип →</a>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Right Now (Na Na Na)</span>
+                        <a href="https://www.youtube.com/watch?v=vIaH35-MLsk&list=RDvIaH35-MLsk&start_radio=1&pp=ygUEYWtvbqAHAQ%3D%3D" target="_blank" class="track-link">Смотреть клип →</a>
+                    </div>
+                    <div class="track-item">
+                        <span class="track-name">Beautiful</span>
+                        <a href="https://www.youtube.com/watch?v=rSOzN0eihsE&list=RDrSOzN0eihsE&start_radio=1&pp=ygUOYmVhdXRpZnVsIGFrb26gBwE%3D" target="_blank" class="track-link">Смотреть клип →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="form-wrapper">
+                    <h2 class="section-title">Заказать мерч</h2>
+                    <p>Оставьте заявку на предзаказ эксклюзивной коллекции.</p>
+                    <form class="form">
+                        <input type="text" placeholder="Имя" required class="form__input">
+                        <input type="email" placeholder="Email" required class="form__input">
+                        <textarea placeholder="Ваш город" class="form__input" rows="2"></textarea>
+                        <button type="submit" class="btn btn--form">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div>
+                <div class="logo">AKON<span>WORLD</span></div>
+                <p>2026 © Все права защищены</p>
+            </div>
+            <div class="footer__contacts">
+                <p>Email: fan@akon-world.com</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
